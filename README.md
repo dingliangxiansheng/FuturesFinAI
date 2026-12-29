@@ -1,6 +1,6 @@
 # FuturesFinAI · 期货业务智能助手
 
-FuturesFinAI 是一个面向商品期货的个人项目，基于 Qwen3.5-4B 构建。系统通过多轮对话理解问题，从版本化规则库查询适用条款，并调用 Python Decimal 核算保证金和持仓盈亏。
+FuturesFinAI 是基于 Qwen3.5-4B 构建的商品期货业务智能助手。系统通过多轮对话理解问题，从版本化规则库查询适用条款，并调用 Python Decimal 核算保证金和持仓盈亏。
 
 ## 效果演示
 
